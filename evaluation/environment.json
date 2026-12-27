@@ -1,0 +1,13 @@
+{
+  "model": "qwen2.5:1.5b",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 140 Stepping 2, GenuineIntel",
+  "logical_cores": 8,
+  "physical_ram_gib": 15.74,
+  "pdf_pages": 214,
+  "passages": 349,
+  "warmup": "excluded",
+  "time": "end-to-end request including retrieval",
+  "memory": "peak summed RSS (Python + Ollama processes), 200 ms sampling; excludes dedicated GPU VRAM",
+  "run_time": "2026-12-27 20:35:55"
+}

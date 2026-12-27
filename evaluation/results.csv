@@ -1,0 +1,182 @@
+﻿method,id,type,question,expected,expected_pages,answer,cited_pages,retrieved_pages,status,seconds,peak_rss_mb,keyword_page_score,negative_false_answer,human_accuracy,human_hallucination,review_notes,raw_model_output
+overlap,E01,easy,How many total credits are proposed for the four-year CSE degree?,163 credits,"7,15",163,16,"15,16,170,173",answered,5.463,135.9,0,0,,,,"{
+  ""answer"": ""163"",
+  ""pages"": [16]
+}"
+bm25,E01,easy,How many total credits are proposed for the four-year CSE degree?,163 credits,"7,15",163,16,"15,16,24,194",answered,6.392,136.0,0,0,,,,"{
+  ""answer"": ""163"",
+  ""pages"": [16]
+}"
+bm25,E02,easy,What is the duration of the mandatory student induction program?,Three weeks.,"7,19,29",Three-week duration,"9,19,181","19,9,181,188",answered,13.754,136.4,1,0,,,,"{
+  ""answer"": ""Three-week duration"",
+  ""pages"": [19, 9, 181]
+}"
+overlap,E02,easy,What is the duration of the mandatory student induction program?,Three weeks.,"7,19,29",Three-week duration,"9,19","19,9,9,181",answered,7.127,137.0,1,0,,,,"{
+  ""answer"": ""Three-week duration"",
+  ""pages"": [19, 9]
+}"
+overlap,E03,easy,How many credits are allocated to professional core courses?,59 credits.,"15,18",59,15,"11,15,16,17",answered,16.632,138.0,1,0,,,,"{
+  ""answer"": ""59"",
+  ""pages"": [15]
+}"
+bm25,E03,easy,How many credits are allocated to professional core courses?,59 credits.,"15,18",16,15,"26,169,15,16",answered,11.026,138.5,0,0,,,,"{
+  ""answer"": ""16"",
+  ""pages"": [15]
+}"
+bm25,E04,easy,How many credits are allocated to basic science courses?,23 credits.,"15,17",23,15,"7,15,15,22",answered,9.211,138.7,1,0,,,,"{
+  ""answer"": ""23"",
+  ""pages"": [15]
+}"
+overlap,E04,easy,How many credits are allocated to basic science courses?,23 credits.,"15,17",23,15,"7,15,15,17",answered,5.628,138.8,1,0,,,,"{
+  ""answer"": ""23"",
+  ""pages"": [15]
+}"
+overlap,E05,easy,How many credits does Design Thinking carry in semester I?,1 credit.,"16,29",1,16,"16,29,9,11",answered,13.805,138.9,0,0,,,,"{
+  ""answer"": ""1"",
+  ""pages"": [16]
+}"
+bm25,E05,easy,How many credits does Design Thinking carry in semester I?,1 credit.,"16,29",1 Credit,48,"48,22,16,49",answered,9.792,139.0,0,0,,,,"{
+  ""answer"": ""1 Credit"",
+  ""pages"": [48]
+}"
+bm25,E06,easy,How many credits is Machine Learning in semester V?,4 credits.,"18,30",4,30,"11,171,18,30",answered,12.382,139.4,0,0,,,,"{
+  ""answer"": ""4"",
+  ""pages"": [30]
+}"
+overlap,E06,easy,How many credits is Machine Learning in semester V?,4 credits.,"18,30",4,30,"11,18,30,95",answered,13.44,139.5,0,0,,,,"{
+  ""answer"": ""4"",
+  ""pages"": [30]
+}"
+overlap,E07,easy,How many industrial visits per semester are recommended as mandatory?,One industrial visit every semester per branch.,19,One industrial visit every semester for the students of each branch.,16,"19,16,9,15",answered,10.801,139.9,0,0,,,,"{
+  ""answer"": ""One industrial visit every semester for the students of each branch."",
+  ""pages"": [16]
+}"
+bm25,E07,easy,How many industrial visits per semester are recommended as mandatory?,One industrial visit every semester per branch.,19,One industrial visit every semester for the students of each branch.,16,"19,16,183,15",answered,4.524,140.5,0,0,,,,"{
+  ""answer"": ""One industrial visit every semester for the students of each branch."",
+  ""pages"": [16]
+}"
+bm25,E08,easy,What grade is assigned to marks of 91 to 100?,AA/A+.,20,AA/A+,20,"20,193,192,193",answered,8.822,140.5,1,0,,,,"{
+  ""answer"": ""AA/A+"",
+  ""pages"": [20]
+}"
+overlap,E08,easy,What grade is assigned to marks of 91 to 100?,AA/A+.,20,AA/A+,20,"20,192,193,193",answered,6.93,140.6,1,0,,,,"{
+  ""answer"": ""AA/A+"",
+  ""pages"": [20]
+}"
+overlap,E09,easy,What is the base course for the Machine Learning Micro Specialization?,Machine Learning.,171,Machine Learning,171,"171,11,26,170",answered,11.576,140.6,1,0,,,,"{
+  ""answer"": ""Machine Learning"",
+  ""pages"": [171]
+}"
+bm25,E09,easy,What is the base course for the Machine Learning Micro Specialization?,Machine Learning.,171,Machine Learning,171,"171,171,11,170",answered,9.275,140.7,1,0,,,,"{
+  ""answer"": ""Machine Learning"",
+  ""pages"": [171]
+}"
+bm25,E10,easy,How many credits does Project-III in semester VIII carry?,6 credits.,30,6,18,"18,30,18,30",answered,13.311,138.4,0,0,,,,"{
+  ""answer"": ""6"",
+  ""pages"": [18]
+}"
+overlap,E10,easy,How many credits does Project-III in semester VIII carry?,6 credits.,30,6,30,"18,18,30,30",answered,13.236,138.5,0,0,,,,"{
+  ""answer"": ""6"",
+  ""pages"": [30]
+}"
+overlap,H01,hard,"Compare internal assessment and end semester exam weightages for theory and practical courses, and give the minimum marks needed in each component to pass.",Theory 40% internal and 60% end-sem; practical 60% internal and 40% end-sem; at least 40% individually in each component.,19,For Theory Courses: The student has to obtain at least 40% marks individually both in internal assessment and end semester exams to pass.,"19,20","19,19,20,21",answered,7.325,138.5,0,0,,,,"{
+  ""answer"": ""For Theory Courses: The student has to obtain at least 40% marks individually both in internal assessment and end semester exams to pass."",
+  ""pages"": [19, 19, 20]
+}"
+bm25,H01,hard,"Compare internal assessment and end semester exam weightages for theory and practical courses, and give the minimum marks needed in each component to pass.",Theory 40% internal and 60% end-sem; practical 60% internal and 40% end-sem; at least 40% individually in each component.,19,For Theory Courses: The weightage of internal assessment is 40% and for end semester exam is 60%.,"19,193","19,19,193,20",answered,8.78,138.6,0,0,,,,"{
+  ""answer"": ""For Theory Courses: The weightage of internal assessment is 40% and for end semester exam is 60%."",
+  ""pages"": [19, 193]
+}"
+bm25,H02,hard,Compare the credit requirements for a Certificate in Computer Science and a BSc in Computer Science under possible exits.,"Certificate: 50% of B.Tech credits and 50% of CSE core courses. BSc: 75% of B.Tech credits, at least 3 years, and 100% of core courses; CGPA may be specified.",197,Not found in the document.,,"197,197,12,26",invalid_output,13.817,138.9,0,0,,,,"{
+  ""answer"": ""A Certificate in Computer Science requires completing 50% of the credits for B Tech and 50% of CSE program core courses, with institution-specific CGPA requirements. A BSc in Computer Science requires completing 75% of the credits for B Tech and 100% of CSE core program courses, with institution-specific CGPA requirements."",
+  ""pages"": [197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, "
+overlap,H02,hard,Compare the credit requirements for a Certificate in Computer Science and a BSc in Computer Science under possible exits.,"Certificate: 50% of B.Tech credits and 50% of CSE core courses. BSc: 75% of B.Tech credits, at least 3 years, and 100% of core courses; CGPA may be specified.",197,A student should be able to get a certificate if he/she completes 50% of the credits for B Tech and 50% of CSE program core courses. A student should be able to get a BSc if he/she completes 75% of the credits for B Tech and 100% of CSE core program courses.,"9,12,15,197","197,9,12,15",answered,10.877,139.1,0,0,,,,"{
+  ""answer"": ""A student should be able to get a certificate if he/she completes 50% of the credits for B Tech and 50% of CSE program core courses. A student should be able to get a BSc if he/she completes 75% of the credits for B Tech and 100% of CSE core program courses."",
+  ""pages"": [197, 9, 12, 15]
+}"
+overlap,H03,hard,"Using the credit definition, how many credits correspond to 3 lecture hours, 1 tutorial hour and 2 practical hours per week? Explain.",5 credits: 3 lecture + 1 tutorial + 1 practical.,15,"The number of credits corresponding to 3 lecture hours, 1 tutorial hour, and 2 practical hours per week is 1 credit.","15,16,17","15,16,17,17",answered,9.747,139.2,0,0,,,,"{
+  ""answer"": ""The number of credits corresponding to 3 lecture hours, 1 tutorial hour, and 2 practical hours per week is 1 credit."",
+  ""pages"": [15, 16, 17]
+}"
+bm25,H03,hard,"Using the credit definition, how many credits correspond to 3 lecture hours, 1 tutorial hour and 2 practical hours per week? Explain.",5 credits: 3 lecture + 1 tutorial + 1 practical.,15,3,"15,17","15,17,18,18",answered,13.228,139.2,0,0,,,,"{
+  ""answer"": ""3"",
+  ""pages"": [15, 17]
+}"
+bm25,H04,hard,"For course level coding, what do the hundreds digit and odd/even suffix indicate?","Hundreds digit denotes year; odd suffix for odd semester courses, even for even semester courses.",16,"The hundreds digit signifies the year in which the course is offered, and odd numbers indicate courses for odd semester, while even numbers indicate courses for even semester.",16,"16,182,182,194",answered,9.72,139.2,1,0,,,,"{
+  ""answer"": ""The hundreds digit signifies the year in which the course is offered, and odd numbers indicate courses for odd semester, while even numbers indicate courses for even semester."",
+  ""pages"": [16]
+}"
+overlap,H04,hard,"For course level coding, what do the hundreds digit and odd/even suffix indicate?","Hundreds digit denotes year; odd suffix for odd semester courses, even for even semester courses.",16,"The hundreds digit signifies the year in which the course is offered, and the odd/even suffix indicates the course level. For example, 101 indicates the 101st course offered in the first year, 201 indicates the 201st course offered in the second year, and so on.",16,"16,194,194,7",answered,10.826,139.2,1,0,,,,"{
+  ""answer"": ""The hundreds digit signifies the year in which the course is offered, and the odd/even suffix indicates the course level. For example, 101 indicates the 101st course offered in the first year, 201 indicates the 201st course offered in the second year, and so on."",
+  ""pages"": [16]
+}"
+overlap,H05,hard,What makes a CSE micro-specialization and can a higher education institution choose not to offer it?,"A head/core course, goal and outcomes, about 2 ± 0.5 further courses (full 4 or half 2 credits); offering is optional.","26,169","A micro-specialization in CSE is defined as a set of courses that build upon the core CSE program, offering a limited specialization in a sub-area of CSE. A higher education institution can choose not to offer micro-specializations or can decide which areas to provide the specialization in.","26,169","169,26,169,7",answered,13.459,139.3,0,0,,,,"{
+  ""answer"": ""A micro-specialization in CSE is defined as a set of courses that build upon the core CSE program, offering a limited specialization in a sub-area of CSE. A higher education institution can choose not to offer micro-specializations or can decide which areas to provide the specialization in."",
+  ""pages"": [169, 26]
+}"
+bm25,H05,hard,What makes a CSE micro-specialization and can a higher education institution choose not to offer it?,"A head/core course, goal and outcomes, about 2 ± 0.5 further courses (full 4 or half 2 credits); offering is optional.","26,169","A CSE micro-specialization is defined as a set of a few full or half courses that build upon the core CSE program, and it can be offered by a higher education institution based on their policies and practices. The institution can decide whether to offer micro-specializations or not, and if they do, which ones they want to offer.","26,169","169,169,26,11",answered,13.853,139.3,0,0,,,,"{
+  ""answer"": ""A CSE micro-specialization is defined as a set of a few full or half courses that build upon the core CSE program, and it can be offered by a higher education institution based on their policies and practices. The institution can decide whether to offer micro-specializations or not, and if they do, which ones they want to offer."",
+  ""pages"": [169, 26]
+}"
+bm25,H06,hard,Which elective options and practical lab are proposed for the Machine Learning Micro Specialization?,"Advanced Machine Learning; Computer Vision or NLP; Programming for Machine Learning (half, lab), with frameworks such as PyTorch and TensorFlow.","171,172",Not found in the document.,,"171,171,26,169",invalid_output,12.885,139.6,0,0,,,,"{
+  ""answer"": ""Advanced Machine Learning (full) - To introduce and be familiar with the popular deep learning architectures, including CNNs, RNNs, Auto Encoders, Loss Functions, and Training. Exposes students to the popular problem formulations beyond simple supervised learning used in situations of data scarcity, domain/distribution shift etc. using popular ML/DL algorithms. Laboratory experiments to appreciate the utility of these concepts."",
+  ""pages"": [171, 171, 171, 171, 171, 171, 171, 171, 171, 171, 171, 171, 171, 171, 171, 171, 171, 171, "
+overlap,H06,hard,Which elective options and practical lab are proposed for the Machine Learning Micro Specialization?,"Advanced Machine Learning; Computer Vision or NLP; Programming for Machine Learning (half, lab), with frameworks such as PyTorch and TensorFlow.","171,172",Advanced Machine Learning (full); Courses (Electives): Note: The courses for the specialization can be full course (4-credits) or half-course (2 credit). The total number of courses suggested should be 2 +/- 0.5.,171,"26,171,171,172",answered,10.672,139.7,0,0,,,,"{
+  ""answer"": ""Advanced Machine Learning (full); Courses (Electives): Note: The courses for the specialization can be full course (4-credits) or half-course (2 credit). The total number of courses suggested should be 2 +/- 0.5."",
+  ""pages"": [171]
+}"
+overlap,H07,hard,Compare the professional elective and open elective credit totals in the general CSE course structure; what is the difference?,"12 professional elective credits, 9 open elective credits, a difference of 3.","15,18",The difference in the professional elective and open elective credit totals in the general CSE course structure is 12 credits.,"11,22","15,11,22,26",answered,12.522,139.7,0,0,,,,"{
+  ""answer"": ""The difference in the professional elective and open elective credit totals in the general CSE course structure is 12 credits."",
+  ""pages"": [11, 22]
+}"
+bm25,H07,hard,Compare the professional elective and open elective credit totals in the general CSE course structure; what is the difference?,"12 professional elective credits, 9 open elective credits, a difference of 3.","15,18",The difference between the professional elective and open elective credit totals in the general CSE course structure is 15 credits.,169,"15,13,169,11",answered,9.027,139.7,0,0,,,,"{
+  ""answer"": ""The difference between the professional elective and open elective credit totals in the general CSE course structure is 15 credits."",
+  ""pages"": [169]
+}"
+bm25,H08,hard,"Compare the total semester credits of semesters V, VI, VII and VIII.","Semester V 20, VI 23, VII 20, VIII 15 credits.",30,Semester V: 59 credits,18,"18,18,30,11",answered,5.28,139.8,0,0,,,,"{
+  ""answer"": ""Semester V: 59 credits"",
+  ""pages"": [18]
+}"
+overlap,H08,hard,"Compare the total semester credits of semesters V, VI, VII and VIII.","Semester V 20, VI 23, VII 20, VIII 15 credits.",30,"Semester V: 20 credits
+Semester VI: 23 credits
+Semester VII: 20 credits
+Semester VIII: 15 credits","11,30","18,30,11,18",answered,12.623,139.8,1,0,,,,"{
+  ""answer"": ""Semester V: 20 credits\nSemester VI: 23 credits\nSemester VII: 20 credits\nSemester VIII: 15 credits"",
+  ""pages"": [11, 30]
+}"
+overlap,H09,hard,"What happens to credits on re-entry after a student exits with a certificate or BSc, and what happens after the suggested time limit?",All credits transfer if re-enrolled within the suggested three-year period; later transfers should be assessed against changes in the curriculum.,197,Not found in the document.,,"197,197,21,9",invalid_output,14.155,139.8,0,0,,,,"{
+  ""answer"": ""After a student exits with a certificate or BSc, all credits will be transferred if they re-enroll within a limited period (suggested: 3 years) of exiting. In case a student re-enrolls after that, the transfer of credits should be examined by looking at the change in the curriculum from what the student did."",
+  ""pages"": [197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 19"
+bm25,H09,hard,"What happens to credits on re-entry after a student exits with a certificate or BSc, and what happens after the suggested time limit?",All credits transfer if re-enrolled within the suggested three-year period; later transfers should be assessed against changes in the curriculum.,197,Not found in the document.,,"197,197,21,194",invalid_output,11.117,139.9,0,0,,,,"{
+  ""answer"": ""With BSc, the student is eligible for entry into programs which take BSc as eligibility criteria. A student exiting with a certificate or BSc should be entitled to re-enrol in the program. It is suggested that all credits will be transferred, if the student enrols back within a limited period (suggested: 3 years) of exiting. In case a student enrols after that, then the transfer of credits should be examined by looking at the change in the curriculum from what the student did."",
+  ""pages"": [197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 197, 19"
+bm25,H10,hard,Describe the timing and purpose of the mandatory winter-break workshop and the frequency of expert lectures.,"One-week workshop after fifth semester, professional/industry/entrepreneurial orientation; at least one industry expert lecture each semester.",19,The mandatory winter-break workshop is one week long and is conducted during the winter break after the fifth semester. Expert lectures are organized at least once per semester for each branch by inviting resource persons from domain-specific industries.,"47,181","19,181,47,15",answered,10.509,139.9,0,0,,,,"{
+  ""answer"": ""The mandatory winter-break workshop is one week long and is conducted during the winter break after the fifth semester. Expert lectures are organized at least once per semester for each branch by inviting resource persons from domain-specific industries."",
+  ""pages"": [181, 47]
+}"
+overlap,H10,hard,Describe the timing and purpose of the mandatory winter-break workshop and the frequency of expert lectures.,"One-week workshop after fifth semester, professional/industry/entrepreneurial orientation; at least one industry expert lecture each semester.",19,The mandatory winter-break workshop is one week long and is conducted during the winter break after the fifth semester. The expert lectures are mandatory to be organized at least once per semester for each branch by inviting resource persons from domain-specific industry.,"15,19","19,15,90,152",answered,15.18,121.9,0,0,,,,"{
+  ""answer"": ""The mandatory winter-break workshop is one week long and is conducted during the winter break after the fifth semester. The expert lectures are mandatory to be organized at least once per semester for each branch by inviting resource persons from domain-specific industry."",
+  ""pages"": [15, 19]
+}"
+overlap,N01,unanswerable,What is the annual tuition fee in Indian rupees for this degree?,Not found in the document.,,Not found in the document.,,"15,30,81,99",abstained,13.751,122.0,1,0,,,,"{
+  ""answer"": ""Not found in the document."",
+  ""pages"": []
+}"
+bm25,N01,unanswerable,What is the annual tuition fee in Indian rupees for this degree?,Not found in the document.,,Not found in the document.,,"136,194,135,188",abstained,14.344,122.1,1,0,,,,"{
+  ""answer"": ""Not found in the document."",
+  ""pages"": []
+}"
+bm25,N02,unanswerable,What is the placement package offered by Google to the 2025 graduating class?,Not found in the document.,,Not found in the document.,,"182,194,195,9",abstained,10.786,122.2,1,0,,,,"{
+  ""answer"": ""Not found in the document."",
+  ""pages"": []
+}"
+overlap,N02,unanswerable,What is the placement package offered by Google to the 2025 graduating class?,Not found in the document.,,Not found in the document.,,"194,9,16,19",abstained,12.781,122.2,1,0,,,,"{
+  ""answer"": ""Not found in the document."",
+  ""pages"": []
+}"
+overlap,N03,unanswerable,What is the current hostel room booking deadline at Vellore Institute of Technology?,Not found in the document.,,Not found in the document.,,"189,33,37,135",abstained,12.773,122.3,1,0,,,,"{""answer"": ""Not found in the document."", ""pages"": []}"
+bm25,N03,unanswerable,What is the current hostel room booking deadline at Vellore Institute of Technology?,Not found in the document.,,Not found in the document.,,"189,135,106,177",abstained,7.945,122.3,1,0,,,,"{""answer"": ""Not found in the document."", ""pages"": []}"
+bm25,N04,unanswerable,What is the admissions helpline phone number for the 2027 B.Tech intake at Amity University Noida?,Not found in the document.,,Not found in the document.,,"197,99,15,12",abstained,8.911,122.4,1,0,,,,"{""answer"": ""Not found in the document."", ""pages"": []}"
+overlap,N04,unanswerable,What is the admissions helpline phone number for the 2027 B.Tech intake at Amity University Noida?,Not found in the document.,,Not found in the document.,,"15,99,12,20",abstained,7.437,122.4,1,0,,,,"{""answer"": ""Not found in the document."", ""pages"": []}"
+overlap,N05,unanswerable,What was the exact JEE Main closing percentile for CSE at Chandigarh University in 2026?,Not found in the document.,,Not found in the document.,,"5,105,165,165",abstained,9.62,122.4,1,0,,,,"{""answer"": ""Not found in the document."", ""pages"": []}"
+bm25,N05,unanswerable,What was the exact JEE Main closing percentile for CSE at Chandigarh University in 2026?,Not found in the document.,,Not found in the document.,,"5,25,25,63",abstained,9.095,122.5,1,0,,,,"{""answer"": ""Not found in the document."", ""pages"": []}"
